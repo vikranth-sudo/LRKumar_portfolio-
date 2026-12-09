@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#173157"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <g opacity="0.13" stroke="#D4AF37" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Substation Building -->
+  <rect x="160" y="185" width="320" height="175" fill="#112240" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="180" y="210" width="280" height="24" fill="#1B365D" stroke="#D4AF37" stroke-width="1"/>
+  <rect x="195" y="255" width="60" height="105" fill="#0A192F" stroke="#E5C158" stroke-width="1.5"/>
+  <rect x="280" y="255" width="75" height="65" fill="#1E3A5F" stroke="#D4AF37" stroke-width="1"/>
+  <rect x="375" y="255" width="75" height="65" fill="#1E3A5F" stroke="#D4AF37" stroke-width="1"/>
+  <!-- High Voltage Gantry & Transformers -->
+  <path d="M540 360 V140 H660 V360" stroke="#E5C158" stroke-width="3"/>
+  <line x1="540" y1="190" x2="660" y2="190" stroke="#E5C158" stroke-width="2"/>
+  <rect x="565" y="255" width="70" height="105" fill="#1E3A5F" stroke="#D4AF37" stroke-width="2"/>
+  <line x1="100" y1="360" x2="700" y2="360" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M60 60 H220 M60 60 V105" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+  <text x="72" y="84" fill="#E5C158" font-family="monospace" font-size="13" opacity="0.85">132/11 KV SUBSTATION • DEWA</text>
+</svg>

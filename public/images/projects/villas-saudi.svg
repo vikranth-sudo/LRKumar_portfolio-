@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <g opacity="0.12" stroke="#D4AF37" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Modern Duplex Villas -->
+  <rect x="130" y="190" width="250" height="170" fill="#162B4D" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="115" y="175" width="280" height="18" fill="#D4AF37" fill-opacity="0.85"/>
+  <rect x="160" y="215" width="80" height="55" fill="#0A192F" stroke="#E5C158" stroke-width="1.5"/>
+  <rect x="265" y="215" width="85" height="145" fill="#0F2342" stroke="#D4AF37" stroke-width="1.5"/>
+  <rect x="420" y="190" width="250" height="170" fill="#162B4D" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="405" y="175" width="280" height="18" fill="#D4AF37" fill-opacity="0.85"/>
+  <rect x="450" y="215" width="85" height="145" fill="#0F2342" stroke="#D4AF37" stroke-width="1.5"/>
+  <rect x="560" y="215" width="80" height="55" fill="#0A192F" stroke="#E5C158" stroke-width="1.5"/>
+  <line x1="80" y1="360" x2="720" y2="360" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M60 60 H220 M60 60 V105" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+  <text x="72" y="84" fill="#E5C158" font-family="monospace" font-size="13" opacity="0.85">RESIDENTIAL DUPLEX VILLAS</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060F1D"/>
+      <stop offset="100%" stop-color="#1B365D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)"/>
+  <g opacity="0.14" stroke="#D4AF37" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- High-Rise Towers -->
+  <rect x="170" y="100" width="130" height="260" fill="#112240" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="330" y="140" width="110" height="220" fill="#162B4D" stroke="#D4AF37" stroke-width="2"/>
+  <!-- Tower grid lines -->
+  <g stroke="#E5C158" stroke-width="1" opacity="0.55">
+    <line x1="170" y1="145" x2="300" y2="145"/><line x1="170" y1="190" x2="300" y2="190"/>
+    <line x1="170" y1="235" x2="300" y2="235"/><line x1="170" y1="280" x2="300" y2="280"/>
+    <line x1="213" y1="100" x2="213" y2="360"/><line x1="256" y1="100" x2="256" y2="360"/>
+    <line x1="330" y1="185" x2="440" y2="185"/><line x1="330" y1="230" x2="440" y2="230"/>
+    <line x1="330" y1="275" x2="440" y2="275"/>
+  </g>
+  <!-- Bridge / Railway Siding Viaduct -->
+  <path d="M470 305 H720" stroke="#E5C158" stroke-width="4"/>
+  <path d="M495 305 V360 M565 305 V360 M635 305 V360 M705 305 V360" stroke="#D4AF37" stroke-width="5"/>
+  <path d="M495 330 Q530 305 565 330 Q600 305 635 330 Q670 305 705 330" stroke="#D4AF37" stroke-width="2" fill="none"/>
+  <line x1="80" y1="360" x2="740" y2="360" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M60 60 H220 M60 60 V105" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+  <text x="72" y="84" fill="#E5C158" font-family="monospace" font-size="13" opacity="0.85">HIGH-RISE &amp; RAIL INFRASTRUCTURE</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A192F"/>
+      <stop offset="65%" stop-color="#1B365D"/>
+      <stop offset="100%" stop-color="#C9A227" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <g opacity="0.14" stroke="#D4AF37" stroke-width="1">
+    <path d="M0 75H800M0 150H800M0 225H800M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450"/>
+  </g>
+  <!-- Desert dunes / mountains -->
+  <path d="M0 270 Q160 205 320 255 T640 235 L800 265 L800 450 L0 450 Z" fill="#132642"/>
+  <path d="M0 300 Q200 250 420 285 T800 275 L800 450 L0 450 Z" fill="#0D1D35"/>
+  <!-- Perspective Highway -->
+  <polygon points="365,265 435,265 690,450 110,450" fill="url(#road)"/>
+  <polygon points="365,265 372,265 135,450 110,450" fill="#D4AF37" opacity="0.8"/>
+  <polygon points="428,265 435,265 690,450 665,450" fill="#D4AF37" opacity="0.8"/>
+  <!-- Dashed center line -->
+  <line x1="400" y1="272" x2="400" y2="445" stroke="#E5C158" stroke-width="4" stroke-dasharray="18 14"/>
+  <!-- Box Culvert Structure -->
+  <rect x="260" y="340" width="280" height="24" rx="2" fill="#334155" stroke="#D4AF37" stroke-width="1.5"/>
+  <rect x="295" y="346" width="55" height="14" fill="#060F1D"/>
+  <rect x="372" y="346" width="55" height="14" fill="#060F1D"/>
+  <rect x="450" y="346" width="55" height="14" fill="#060F1D"/>
+  <!-- Engineering Markers -->
+  <circle cx="400" cy="265" r="4" fill="#E5C158"/>
+  <path d="M60 60 H180 M60 60 V110" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+  <text x="72" y="84" fill="#E5C158" font-family="monospace" font-size="13" opacity="0.85">85.44 KM ASPHALT CORRIDOR</text>
+</svg>
